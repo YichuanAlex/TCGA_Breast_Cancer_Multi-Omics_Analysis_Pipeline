@@ -1,0 +1,3 @@
+2024-07-19 09:33:36,563 enrichr2718040315856::[INFO    ] Run: MSigDB_Hallmark_2020 
+2024-07-19 09:33:36,563 enrichr2718040315856::[DEBUG   ] Enrichr service using library: MSigDB_Hallmark_2020
+2024-07-19 09:33:40,017 enrichr2718040315856::[INFO    ] Save enrichment results for MSigDB_Hallmark_2020 
